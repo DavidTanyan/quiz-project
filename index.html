@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Викторина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Викторина</h1>
+
+        <div id="quiz">
+
+     
+            <div id="question-container">
+                <div id="question"></div>
+                <div id="answers">
+                 
+                </div>
+            </div>
+            <div id="timer">
+                Время: <span id="time">15</span> сек
+            </div>
+
+            <div class="buttons">
+                <button id="nextBtn">Далее</button>
+                <button id="restartBtn" style="display:none;">Пройти заново</button>
+            </div>
+
+        </div>
+
+        <div id="result" style="display:none;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
